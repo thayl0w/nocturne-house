@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Browse the NOCTURNE HOUSE instrument archive — guitars, basses, keys, drums, studio tools and accessories." />
+  <title>Shop the House — NOCTURNE HOUSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/shop.css" />
+</head>
+<body>
+  <div class="announcement">THE HOUSE ARCHIVE <i></i> COMPLIMENTARY SETUP <i></i> PRIVATE AUDITIONS AVAILABLE</div>
+  <header class="shop-header">
+    <a class="wordmark" href="index.html"><b>NOCTURNE</b><span>HOUSE OF INSTRUMENTS</span></a>
+    <nav><a href="shop.html" class="active">Shop</a><a href="index.html#craft">Custom</a><a href="soundprint.html">Soundprint</a><a href="audition.html">Private audition</a></nav>
+    <div class="shop-head-actions"><button id="open-search" aria-label="Focus catalog search">⌕</button><a class="audition-cta" href="audition.html">Book an audition</a></div>
+  </header>
+
+  <main>
+    <section class="catalog-hero">
+      <p class="kicker">THE NOCTURNE HOUSE ARCHIVE</p>
+      <h1>Find the instrument<br><em>that answers back.</em></h1>
+      <p>Browse a deep house inventory organized by family, feel and tonal intention. Every listing is a showroom concept piece and can be added to a private audition shortlist.</p>
+      <div class="catalog-statline"><span><b id="inventory-count">0</b> pieces in the archive</span><span><b>7</b> instrument families</span><span><b>1</b> player-first standard</span></div>
+    </section>
+
+    <section class="catalog-shell">
+      <aside class="filters" aria-label="Catalog filters">
+        <div class="filter-title"><span>FILTER THE HOUSE</span><button id="clear-filters">CLEAR</button></div>
+        <label class="search-label" for="catalog-search">Search</label>
+        <div class="search-wrap"><input id="catalog-search" type="search" placeholder="Model, family, character…" autocomplete="off"><span>⌕</span></div>
+        <fieldset><legend>Family</legend><div id="family-filters" class="filter-list"></div></fieldset>
+        <fieldset><legend>Character</legend><div id="tone-filters" class="filter-list compact"></div></fieldset>
+        <fieldset><legend>Price</legend><label class="range-row"><input id="price-range" type="range" min="250" max="7000" step="50" value="7000"><span>Up to <b id="price-value">$7,000</b></span></label></fieldset>
+        <fieldset><legend>Availability</legend><label class="check"><input id="in-stock-only" type="checkbox"><span></span>In house now</label></fieldset>
+      </aside>
+
+      <section class="catalog-main">
+        <div class="catalog-toolbar">
+          <div><p id="result-label">THE FULL HOUSE</p><h2 id="result-count">0 pieces</h2></div>
+          <label>Sort <select id="sort-select"><option value="featured">House order</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name</option></select></label>
+        </div>
+        <div class="active-filters" id="active-filters" aria-live="polite"></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="catalog-empty" id="catalog-empty" hidden><span>NO MATCH FOUND</span><h3>Try opening the filter a little wider.</h3><button id="reset-empty">Reset filters</button></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Close product details">×</button>
+    <div class="dialog-media"><img id="dialog-image" alt=""></div>
+    <div class="dialog-copy">
+      <p class="dialog-eyebrow" id="dialog-family"></p><h2 id="dialog-name"></h2><p class="dialog-price" id="dialog-price"></p>
+      <p class="dialog-description" id="dialog-description"></p>
+      <div class="tone-badges" id="dialog-tones"></div>
+      <dl id="dialog-specs"></dl>
+      <div class="dialog-actions"><a id="dialog-audition" href="audition.html" class="gold-button">Reserve for audition →</a><button id="dialog-continue">Keep browsing</button></div>
+    </div>
+  </dialog>
+
+  <footer><a class="wordmark" href="index.html"><b>NOCTURNE</b><span>HOUSE OF INSTRUMENTS</span></a><p>A conceptual premium showroom. Inventory names, specifications and prices are demonstrative.</p><div><a href="shop.html">Archive</a><a href="soundprint.html">Soundprint</a><a href="audition.html">Private audition</a></div></footer>
+  <script src="assets/shop.js"></script>
+</body>
+</html>

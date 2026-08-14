@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Private Audition — NOCTURNE HOUSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="audition-page">
+<header class="profile-header"><a class="brand" href="index.html"><span class="brand-mark">N/H</span><span><b>NOCTURNE HOUSE</b><small>INSTRUMENTS OF CHARACTER</small></span></a><a href="index.html">Back to house</a></header>
+<main class="audition-shell">
+  <section class="audition-intro">
+    <p class="kicker">PRIVATE AUDITION / BY APPOINTMENT</p>
+    <h1>One room.<br><em>A small number of right choices.</em></h1>
+    <p>Reserve a focused session built around your Soundprint. This concept calendar demonstrates the flow; it does not send a real reservation.</p>
+    <div class="profile-summary" id="profile-summary"><span>NO SOUNDPRINT YET</span><p>Complete your profile first and this room will personalize itself.</p><a href="soundprint.html">Build my Soundprint →</a></div><div class="profile-summary" id="piece-summary" hidden></div>
+  </section>
+  <section class="booking-panel">
+    <div class="booking-top"><div><p class="kicker">SELECT A SESSION</p><h2>Choose your listening room.</h2></div><div class="session-tabs" role="group"><button class="session-tab active" data-session="45" aria-pressed="true">45 min / focused</button><button class="session-tab" data-session="75" aria-pressed="false">75 min / comparative</button></div></div>
+    <div class="calendar-shell">
+      <div class="calendar"><div class="calendar-head"><button id="cal-prev" aria-label="Previous month">←</button><h3 id="cal-title"></h3><button id="cal-next" aria-label="Next month">→</button></div><div class="calendar-grid" id="calendar-grid"></div></div>
+      <div class="times"><p class="kicker">AVAILABLE STARTS</p><div id="time-grid"></div><div class="selected-slot" id="selected-slot">Choose a date to reveal session times.</div></div>
+    </div>
+    <form class="audition-form" id="audition-form" novalidate>
+      <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+      <div class="full"><label for="note">What would make this session useful?</label><textarea id="note" name="note" rows="3" placeholder="Compare neck profiles, find a quieter keyboard action, hear two pickup voices…"></textarea></div>
+      <button class="button button-gold full" type="submit">Hold this audition <span>→</span></button>
+      <p class="form-status full" id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+<script src="assets/audition.js"></script>
+</body></html>

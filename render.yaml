@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: nocturne-house
+    runtime: static
+    staticPublishPath: .
+    buildCommand: echo "Static site ready"
