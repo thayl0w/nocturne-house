@@ -55,7 +55,7 @@
   }
   function renderPills(){
     const p=[]; if(state.family!=='all')p.push(families.find(f=>f.id===state.family).label); if(state.query)p.push(`“${state.query}”`); if(state.maxPrice<7000)p.push(`≤ ${money(state.maxPrice)}`); if(state.inStock)p.push('In house now'); state.tones.forEach(t=>p.push(t));
-    els.active.innerHTML=p.map(v=>`<span class="filter-pill">${v}</span>`).join('');
+    els.active.replaceChildren(...p.map((value) => { const pill = document.createElement('span'); pill.className = 'filter-pill'; pill.textContent = value; return pill; }));
   }
   function reset(){state.family='all';state.tones.clear();state.query='';state.maxPrice=7000;state.inStock=false;state.sort='featured';els.search.value='';els.price.value='7000';els.priceValue.textContent='$7,000';els.stock.checked=false;els.sort.value='featured';document.querySelectorAll('input[name=family]').forEach(x=>x.checked=x.value==='all');els.tones.querySelectorAll('input').forEach(x=>x.checked=false);history.replaceState(null,'','shop.html');render()}
   els.families.addEventListener('change',e=>{if(e.target.name==='family'){state.family=e.target.value;history.replaceState(null,'',state.family==='all'?'shop.html':`shop.html?category=${state.family}`);render()}});
